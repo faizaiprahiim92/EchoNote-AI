@@ -1,0 +1,8 @@
+Flask==3.0.0
+flask-cors==4.0.0
+openai-whisper==20231117
+gTTS==2.4.0
+sumy==5.7.0
+numpy==1.26.0
+werkzeug==3.0.1
+requests==2.31.0

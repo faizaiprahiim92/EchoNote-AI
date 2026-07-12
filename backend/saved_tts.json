@@ -1,0 +1,133 @@
+[
+    {
+        "id": "b6f7e74b-4767-40de-965a-23c7e7598465",
+        "filename": "0e08a080-8a23-4905-a3b3-ad3d4bbc1e07.mp3",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\tts_audio\\0e08a080-8a23-4905-a3b3-ad3d4bbc1e07.mp3",
+        "text": "In today\u2019s digital world, a huge amount of information is generated every day. Students and professi",
+        "voice": "en",
+        "created_at": "2026-04-22T17:47:16.941927"
+    },
+    {
+        "id": "fc1d2390-07fa-4320-9db9-0130f63ee526",
+        "filename": "889c1c6b-4fa9-4ee2-a1da-aa68ee82843a.mp3",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\tts_audio\\889c1c6b-4fa9-4ee2-a1da-aa68ee82843a.mp3",
+        "text": "hello this isthe test of Api",
+        "voice": "en",
+        "created_at": "2026-04-26T17:42:06.230579"
+    },
+    {
+        "id": "4f679888-8f70-4939-98c7-ecd3a88a0e3e",
+        "filename": "df4c2439-adbf-4e8d-98f2-fd193f0698d6.mp3",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\tts_audio\\df4c2439-adbf-4e8d-98f2-fd193f0698d6.mp3",
+        "text": "hi everyone",
+        "voice": "en",
+        "created_at": "2026-04-26T19:11:31.731904"
+    },
+    {
+        "id": "3e1d3a38-2a62-4dee-b774-a962844f5279",
+        "filename": "ec90eaea-1ff5-491f-aee4-2581deb26534.mp3",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\tts_audio\\ec90eaea-1ff5-491f-aee4-2581deb26534.mp3",
+        "text": "In today\u2019s digital world, a huge amount of information is generated every day. Students and professi",
+        "voice": "en",
+        "created_at": "2026-04-26T19:39:30.519801"
+    },
+    {
+        "id": "18e09c00-e822-494b-a061-919a0768048c",
+        "filename": "420b80ea-1353-454f-9cc9-cddd373088cb.mp3",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\tts_audio\\420b80ea-1353-454f-9cc9-cddd373088cb.mp3",
+        "text": "hi my name is faiza i am student at jazeera univercity and i am study coputer sceiness and informati",
+        "voice": "en",
+        "language": "en",
+        "created_at": "2026-04-26T20:07:03.755281"
+    },
+    {
+        "id": "ce38a109-fdb3-4043-984b-aa6dfeccddbc",
+        "filename": "15fbf10e-1a7e-4b0f-8511-8ca2917b7590.mp3",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\tts_audio\\15fbf10e-1a7e-4b0f-8511-8ca2917b7590.mp3",
+        "text": "hello how are you",
+        "voice": "en",
+        "language": "en",
+        "created_at": "2026-04-26T21:30:28.574575"
+    },
+    {
+        "id": "10a95c34-b485-4c26-9c0b-152a7d9faa3f",
+        "filename": "3d8f4c61-c736-49df-a269-5271109e915d.mp3",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\tts_audio\\3d8f4c61-c736-49df-a269-5271109e915d.mp3",
+        "text": "In today\u2019s digital world, a huge amount of information is generated every day. Students and professi",
+        "voice": "en",
+        "language": "en",
+        "created_at": "2026-04-27T10:20:44.785905"
+    },
+    {
+        "id": "f8618c10-1a40-4bf6-8775-272d860dadda",
+        "filename": "96227612-90d6-4a23-9d8b-8ed700a1ad39.mp3",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\tts_audio\\96227612-90d6-4a23-9d8b-8ed700a1ad39.mp3",
+        "text": "hello",
+        "voice": "en",
+        "language": "en",
+        "created_at": "2026-04-27T12:21:51.754987"
+    },
+    {
+        "id": "7c70f354-a303-4a7b-b347-22149d6f540a",
+        "filename": "0e1859f0-c38f-4e75-9b9b-b6cbfdf9ebd2.mp3",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\tts_audio\\0e1859f0-c38f-4e75-9b9b-b6cbfdf9ebd2.mp3",
+        "text": "hello",
+        "voice": "en",
+        "language": "en",
+        "created_at": "2026-04-28T09:53:11.925463"
+    },
+    {
+        "id": "5a5cb86e-0e19-42f8-9bb8-c819d50e3de7",
+        "filename": "c5b17685-c3ba-44fc-bad8-cea532e30662.mp3",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\tts_audio\\c5b17685-c3ba-44fc-bad8-cea532e30662.mp3",
+        "text": "hi",
+        "voice": "en",
+        "language": "en",
+        "created_at": "2026-04-28T11:20:09.933451"
+    },
+    {
+        "id": "1a50cbb5-6be2-4776-b91f-3ee7ba1cfef2",
+        "filename": "c3f3ec2a-67a9-4bc9-8948-4bcc8da74d23.mp3",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\tts_audio\\c3f3ec2a-67a9-4bc9-8948-4bcc8da74d23.mp3",
+        "text": "In today\u2019s digital world, a huge amount of information is generated every day. Students and professi",
+        "voice": "en",
+        "language": "en",
+        "created_at": "2026-04-28T11:31:51.492498"
+    },
+    {
+        "id": "d6b6831a-d907-4642-b5f0-7cd83387b18e",
+        "filename": "98737f05-e30a-413f-b02e-435f57f05b58.mp3",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\tts_audio\\98737f05-e30a-413f-b02e-435f57f05b58.mp3",
+        "text": "hi every one",
+        "voice": "en",
+        "language": "en",
+        "created_at": "2026-04-28T11:38:44.826807"
+    },
+    {
+        "id": "68a6526e-8b28-42fe-8771-d97a9b7f9ab3",
+        "filename": "0043f7f5-9042-4ef2-b879-b3de17a78920.mp3",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\tts_audio\\0043f7f5-9042-4ef2-b879-b3de17a78920.mp3",
+        "text": "hi everyone",
+        "voice": "en",
+        "language": "en",
+        "created_at": "2026-04-28T11:51:41.851460"
+    },
+    {
+        "id": "743d734a-037e-4bca-a3c8-5851dd2411fa",
+        "filename": "32ba10da-be29-4e53-b728-791c942903ff.mp3",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\tts_audio\\32ba10da-be29-4e53-b728-791c942903ff.mp3",
+        "text": "hi everone",
+        "voice": "en",
+        "language": "en",
+        "created_at": "2026-04-28T11:52:15.931033"
+    },
+    {
+        "id": "dee15d90-abef-4f02-8b3b-342efd3e8e3a",
+        "filename": "9c81836a-7040-4d81-abcf-2c1e45b7c829.mp3",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\tts_audio\\9c81836a-7040-4d81-abcf-2c1e45b7c829.mp3",
+        "text": "In today\u2019s digital world, a huge amount of information is generated every day. Students and professi",
+        "voice": "en",
+        "language": "en",
+        "created_at": "2026-04-28T11:54:07.784935"
+    }
+]

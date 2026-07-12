@@ -1,0 +1,52 @@
+[
+    {
+        "id": "09ad8e65-4a0d-4684-a832-974e55341230",
+        "filename": "8d4134c8-5cc9-48ce-a72f-31ced737c57e_recording_1777322551057.webm",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\recordings\\8d4134c8-5cc9-48ce-a72f-31ced737c57e_recording_1777322551057.webm",
+        "media_type": "audio",
+        "created_at": "2026-04-27T23:42:31.066764",
+        "transcript": "\u0648\u0625\u0630\u0627 \u0633\u0623\u0644\u0643 \u0639\u0628\u0627\u062f\u064a \u0639\u0646\u0646\u064a \u0641\u0625\u0646\u064a \u0642\u0631\u064a\u0628\u0648\u0646 \u0648\u062c\u064a\u0628 \u062f\u0639\u0648\u0629 \u0627\u0644\u062f\u0639\u064a \u0630\u0627\u062f\u0629 \u0639\u0646 \u0641\u0644\u064a\u0633\u062a\u062c\u064a\u0628\u0648\u0646\u064a \u0648\u0627\u0644\u064a\u0624\u0645\u0646\u0648\u0646 \u0628\u0627\u0644\u0639\u0644\u0649\u0647\u0645 \u064a\u0648\u0634\u062f\u0648\u0646",
+        "detected_language": "ar",
+        "transcribed_at": "2026-04-27T23:42:39.503789"
+    },
+    {
+        "id": "9f1b51c1-375c-45dc-9369-13b15cc2ca1a",
+        "filename": "2b56ed3e-fb70-4ca2-8c7e-8fc90e74248f_recording_1777323841391.webm",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\recordings\\2b56ed3e-fb70-4ca2-8c7e-8fc90e74248f_recording_1777323841391.webm",
+        "media_type": "audio",
+        "created_at": "2026-04-28T00:04:01.397887",
+        "transcript": "Hi everyone!",
+        "detected_language": "en",
+        "transcribed_at": "2026-04-28T00:04:03.460547"
+    },
+    {
+        "id": "9a40fdc2-4b22-4673-940f-ffe4abea4f6d",
+        "filename": "bc68e15d-6c42-4c55-9968-a79214b8961a_recording_1777365430918.webm",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\recordings\\bc68e15d-6c42-4c55-9968-a79214b8961a_recording_1777365430918.webm",
+        "media_type": "audio",
+        "created_at": "2026-04-28T11:37:10.931421",
+        "transcript": "Hello everyone, my name is Faiza, I am student at the Zero University.",
+        "detected_language": "en",
+        "transcribed_at": "2026-04-28T11:37:23.702704"
+    },
+    {
+        "id": "fc9a1d05-8664-4125-9b08-552f1f4a741c",
+        "filename": "0fba7d09-630d-4bbb-88d4-e4e4210068dd_recording_1777366137599.webm",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\recordings\\0fba7d09-630d-4bbb-88d4-e4e4210068dd_recording_1777366137599.webm",
+        "media_type": "audio",
+        "created_at": "2026-04-28T11:48:57.621181",
+        "transcript": "Hello everyone!",
+        "detected_language": "en",
+        "transcribed_at": "2026-04-28T11:49:04.447002"
+    },
+    {
+        "id": "56bf2923-9cfa-4f46-aa01-77d4a31dc6b9",
+        "filename": "b4dfd4a9-f2cb-4483-9683-dd2990d3ef8c_recording_1777366171392.webm",
+        "filepath": "C:\\Users\\HP\\Documents\\All Desktop\\EchoNote AI\\backend\\recordings\\b4dfd4a9-f2cb-4483-9683-dd2990d3ef8c_recording_1777366171392.webm",
+        "media_type": "video",
+        "created_at": "2026-04-28T11:49:31.407639",
+        "transcript": "Hi, everyone.",
+        "detected_language": "en",
+        "transcribed_at": "2026-04-28T11:49:39.268855"
+    }
+]

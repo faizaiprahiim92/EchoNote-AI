@@ -1,0 +1,1564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EchoNote - AI-Powered Voice Notes</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
+    <link class="landing-logo" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cdefs%3E%3ClinearGradient id='logoGradNew' x1='0'25%25' y1='0'25%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0'25%25' stop-color='%23e9d5ff'/%3E%3Cstop offset='50%25' stop-color='%23c084fc'/%3E%3Cstop offset='100%25' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='30' cy='30' r='26' fill='none' stroke='url(%23logoGradNew)' stroke-width='1.5' opacity='0.3'/%3E%3Cpath d='M30 12 A18 18 0 0 1 48 30' stroke='url(%23logoGradNew)' stroke-width='2' stroke-linecap='round' fill='none'/%3E%3Cpath d='M30 12 A18 18 0 0 0 12 30' stroke='url(%23logoGradNew)' stroke-width='2' stroke-linecap='round' fill='none'/%3E%3Ccircle cx='30' cy='30' r='6' fill='url(%23logoGradNew)'/%3E%3C/svg%3E">
+</head>
+<body>
+    <div class="landing-page" id="landingPage">
+        <div class="landing-bg">
+            <div class="glow-orb glow-orb-1"></div>
+            <div class="glow-orb glow-orb-2"></div>
+            <div class="glow-orb glow-orb-3"></div>
+        </div>
+        <div class="landing-nav">
+            <div class="landing-nav-links">
+                <a href="#" class="landing-about-link" id="landingAboutBtn">About Us</a>
+            </div>
+        </div>
+        <div class="landing-content">
+            <div class="landing-logo">
+                <svg viewBox="0 0 100 100" fill="none">
+                    <defs>
+                        <linearGradient id="landingGrad" x1="0" y1="0" x2="100" y2="100">
+                            <stop offset="0%" stop-color="#f5d0fe"/>
+                            <stop offset="50%" stop-color="#c084fc"/>
+                            <stop offset="100%" stop-color="#ec4899"/>
+                        </linearGradient>
+                        <filter id="landingLogoGlow">
+                            <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
+                            <feMerge>
+                                <feMergeNode in="coloredBlur"/>
+                                <feMergeNode in="SourceGraphic"/>
+                            </feMerge>
+                        </filter>
+                    </defs>
+                    <circle cx="50" cy="50" r="45" stroke="url(#landingGrad)" stroke-width="2" fill="none" opacity="0.3"/>
+                    <path d="M50 20c-8 0-15 7-15 15v20c0 8 7 15 15 15s15-7 15-15V35c0-8-7-15-15-15z" fill="url(#landingGrad)"/>
+                    <path d="M35 70v5c0 8 7 10 15 10s15-2 15-10v-5" stroke="url(#landingGrad)" stroke-width="4" stroke-linecap="round" fill="none"/>
+                    <line x1="35" y1="85" x2="65" y2="85" stroke="url(#landingGrad)" stroke-width="4" stroke-linecap="round"/>
+                    <circle cx="50" cy="50" r="12" fill="url(#landingGrad)" filter="url(#landingLogoGlow)" opacity="0.9"/>
+                </svg>
+            </div>
+            <h1 class="landing-title">
+                <span class="title-text">EchoNote</span>
+                <span class="title-ai">AI</span>
+            </h1>
+            <p class="landing-subtitle">Smart audio, video, and text processing powered by AI</p>
+            <div class="landing-features">
+                <div class="feature-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/>
+                        <path d="M19 10v2a7 7 0 01-14 0v-2"/>
+                        <path d="M12 19v3M8 22h8"/>
+                    </svg>
+                    <span>Speech to Text</span>
+                </div>
+                <div class="feature-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <circle cx="12" cy="12" r="9"/>
+                        <circle cx="12" cy="12" r="3"/>
+                    </svg>
+                    <span>Text to Speech</span>
+                </div>
+                <div class="feature-card">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                        <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                        <path d="M14 2v6h6"/>
+                    </svg>
+                    <span>AI Notes</span>
+                </div>
+            </div>
+            <button class="enter-btn" id="enterAppBtn">
+                Enter App
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M5 12h14M12 5l7 7-7 7"/>
+                </svg>
+            </button>
+            <p class="landing-note">Recording • Transcription • TTS • API Integration</p>
+        </div>
+
+<div class="landing-about-section" id="landingAboutSection">
+            <button class="back-home-btn" id="backHomeBtn">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M19 12H5M12 19l-7-7 7-7"/>
+                </svg>
+                Back to Home
+            </button>
+
+            <div class="landing-about-hero">
+                <div class="landing-about-logo">
+                    <svg viewBox="0 0 60 60" fill="none">
+                        <defs>
+                            <linearGradient id="aboutLandingGrad" x1="0" y1="0" x2="60" y2="60">
+                                <stop offset="0%" stop-color="#f5d0fe"/>
+                                <stop offset="50%" stop-color="#c084fc"/>
+                                <stop offset="100%" stop-color="#ec4899"/>
+                            </linearGradient>
+                            <filter id="aboutLandingGlow">
+                                <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <circle cx="30" cy="30" r="26" stroke="url(#aboutLandingGrad)" stroke-width="1.5" fill="none" opacity="0.25"/>
+                        <path d="M30 10 A20 20 0 0 1 50 30" stroke="url(#aboutLandingGrad)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                        <path d="M30 10 A20 20 0 0 0 10 30" stroke="url(#aboutLandingGrad)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                        <circle cx="30" cy="30" r="8" fill="url(#aboutLandingGrad)" filter="url(#aboutLandingGlow)"/>
+                    </svg>
+                </div>
+                <h2>About EchoNote AI</h2>
+                <p class="landing-about-tagline">Smart AI-Powered Voice Notes & Recording Studio</p>
+                <p class="landing-about-intro">EchoNote AI is an AI-powered system that helps users record audio/video, convert speech into text, summarize content, generate voice from text, manage notes, and post content to an external API.</p>
+            </div>
+
+            <div class="landing-about-section-card">
+                <h3>How the System Works</h3>
+                <div class="how-it-works-grid">
+                    <div class="how-it-works-step">
+                        <div class="step-number">1</div>
+                        <div class="step-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="9"/>
+                                <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                            </svg>
+                        </div>
+                        <h4>Record or Write</h4>
+                        <p>Record audio/video using your microphone and camera, or write notes directly in the app.</p>
+                    </div>
+                    <div class="how-it-works-step">
+                        <div class="step-number">2</div>
+                        <div class="step-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/>
+                                <path d="M19 10v2a7 7 0 01-14 0v-2"/>
+                            </svg>
+                        </div>
+                        <h4>AI Converts Speech/Text</h4>
+                        <p>Speech is converted to text transcripts, and text is converted to voice/audio using AI.</p>
+                    </div>
+                    <div class="how-it-works-step">
+                        <div class="step-number">3</div>
+                        <div class="step-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                                <path d="M14 2v6h6"/>
+                            </svg>
+                        </div>
+                        <h4>Save and Manage Notes</h4>
+                        <p>Store, organize, and manage your notes, transcripts, summaries, and generated audio.</p>
+                    </div>
+                    <div class="how-it-works-step">
+                        <div class="step-number">4</div>
+                        <div class="step-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <path d="M22 6l-10 7L2 6"/>
+                            </svg>
+                        </div>
+                        <h4>Post to External API</h4>
+                        <p>Send media URLs, text, transcripts, captions, and summaries to external systems.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landing-about-section-card">
+                <h3>Tools and Technologies Used</h3>
+                <div class="landing-tech-grid">
+                    <div class="landing-tech-card">
+                        <div class="landing-tech-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/>
+                            </svg>
+                        </div>
+                        <span>HTML/CSS/JavaScript</span>
+                        <p>Frontend interface, layout, buttons, and browser interaction</p>
+                    </div>
+                    <div class="landing-tech-card">
+                        <div class="landing-tech-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                            </svg>
+                        </div>
+                        <span>Python Flask</span>
+                        <p>Backend server, routes, media handling, and API requests</p>
+                    </div>
+                    <div class="landing-tech-card">
+                        <div class="landing-tech-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                            </svg>
+                        </div>
+                        <span>JSON Storage</span>
+                        <p>Saves notes, recordings metadata, summaries, and generated voice info</p>
+                    </div>
+                    <div class="landing-tech-card">
+                        <div class="landing-tech-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="9"/>
+                                <circle cx="12" cy="12" r="3"/>
+                            </svg>
+                        </div>
+                        <span>MediaRecorder API</span>
+                        <p>Records audio/video from microphone and camera</p>
+                    </div>
+                    <div class="landing-tech-card">
+                        <div class="landing-tech-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/>
+                            </svg>
+                        </div>
+                        <span>Speech-to-Text</span>
+                        <p>Converts voice/audio/video speech into readable transcript</p>
+                    </div>
+                    <div class="landing-tech-card">
+                        <div class="landing-tech-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/>
+                                <path d="M19 10v2a7 7 0 01-14 0v-2"/>
+                            </svg>
+                        </div>
+                        <span>Text-to-Speech</span>
+                        <p>Converts written text into voice/audio</p>
+                    </div>
+                    <div class="landing-tech-card">
+                        <div class="landing-tech-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                            </svg>
+                        </div>
+                        <span>FFmpeg</span>
+                        <p>Helps process audio/video files</p>
+                    </div>
+                    <div class="landing-tech-card">
+                        <div class="landing-tech-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                <path d="M22 6l-10 7L2 6"/>
+                            </svg>
+                        </div>
+                        <span>REST API</span>
+                        <p>Sends media URLs, text, transcript, captions, and summaries to external systems</p>
+                    </div>
+                    <div class="landing-tech-card">
+                        <div class="landing-tech-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/>
+                            </svg>
+                        </div>
+                        <span>Ngrok</span>
+                        <p>Creates a public test URL for local media during API testing</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landing-about-section-card">
+                <h3>Main Features</h3>
+                <div class="landing-features-grid">
+                    <div class="landing-feature-card">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="9"/>
+                            <circle cx="12" cy="12" r="3"/>
+                        </svg>
+                        <span>Audio Recording</span>
+                    </div>
+                    <div class="landing-feature-card">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="4" width="20" height="14" rx="2"/>
+                            <path d="M10 9l4 3-4 3"/>
+                        </svg>
+                        <span>Video Recording</span>
+                    </div>
+                    <div class="landing-feature-card">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/>
+                        </svg>
+                        <span>Speech-to-Text</span>
+                    </div>
+                    <div class="landing-feature-card">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/>
+                            <path d="M19 10v2a7 7 0 01-14 0v-2"/>
+                        </svg>
+                        <span>Text-to-Speech</span>
+                    </div>
+                    <div class="landing-feature-card">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                        </svg>
+                        <span>Notes Management</span>
+                    </div>
+                    <div class="landing-feature-card">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/>
+                            <path d="M12 6v6l4 2"/>
+                        </svg>
+                        <span>AI Summary</span>
+                    </div>
+                    <div class="landing-feature-card">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                            <circle cx="8.5" cy="8.5" r="1.5"/>
+                        </svg>
+                        <span>Gallery</span>
+                    </div>
+                    <div class="landing-feature-card">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                        </svg>
+                        <span>API Posting</span>
+                    </div>
+                    <div class="landing-feature-card">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/>
+                        </svg>
+                        <span>English and Arabic Support</span>
+                    </div>
+                    <div class="landing-feature-card">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/>
+                            <path d="M12 17h.01"/>
+                        </svg>
+                        <span>Help Assistant</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landing-about-section-card">
+                <h3>Team Members</h3>
+                <div class="landing-team-grid">
+                    <div class="landing-team-card">
+                        <div class="team-avatar-container">
+                            <img src="./assets/team/ilhaam.jpeg" alt="Ilhaam Omar Farah" class="team-member-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                            <div class="team-avatar-fallback" style="display:none">IOF</div>
+                        </div>
+                        <h4>Ilhaam Omar Farah</h4>
+                        <p>Batch 14</p>
+                        <span>Project Team Member</span>
+                    </div>
+                    <div class="landing-team-card">
+                        <div class="team-avatar-container">
+                            <img src="./assets/team/faiza.jpeg" alt="Faiza Ibrahiiim Abdullahi" class="team-member-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                            <div class="team-avatar-fallback" style="display:none">FIA</div>
+                        </div>
+                        <h4>Faiza Ibrahiiim Abdullahi</h4>
+                        <p>Batch 14</p>
+                        <span>Project Team Member</span>
+                    </div>
+                    <div class="landing-team-card">
+                        <div class="team-avatar-container">
+                            <img src="./assets/team/nasteha.jpeg" alt="Nasteha Mohamed Hassan" class="team-member-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                            <div class="team-avatar-fallback" style="display:none">NMH</div>
+                        </div>
+                        <h4>Nasteha Mohamed Hassan</h4>
+                        <p>Batch 14</p>
+                        <span>Project Team Member</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landing-mv-section">
+                <div class="landing-mv-card">
+                    <h4>Our Mission</h4>
+                    <p>To make note-taking easier using AI by helping users capture, convert, organize, and share information.</p>
+                </div>
+                <div class="landing-mv-card">
+                    <h4>Our Vision</h4>
+                    <p>To build smart, accessible, and multilingual AI tools for modern learning and productivity.</p>
+                </div>
+            </div>
+
+            <div class="landing-about-actions">
+                <button class="enter-btn start-app-btn" id="startAppBtn">
+                    Enter App
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7"/>
+                    </svg>
+                </button>
+            </div>
+        </div>
+     </div>
+
+    <div class="app-container hidden" id="appContainer">
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open menu">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <path d="M3 12h18M3 6h18M3 18h18"/>
+            </svg>
+        </button>
+        <nav class="sidebar" id="sidebar">
+            <button class="sidebar-toggle" id="sidebarToggle" aria-label="Toggle sidebar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M15 18l-6-6 6-6"/>
+                </svg>
+            </button>
+            <div class="logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 50 50" fill="none">
+                        <defs>
+                            <linearGradient id="logoGrad" x1="0" y1="0" x2="50" y2="50">
+                                <stop offset="0%" stop-color="#f5d0fe"/>
+                                <stop offset="50%" stop-color="#c084fc"/>
+                                <stop offset="100%" stop-color="#ec4899"/>
+                            </linearGradient>
+                            <filter id="logoGlow">
+                                <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+                                <feMerge>
+                                    <feMergeNode in="coloredBlur"/>
+                                    <feMergeNode in="SourceGraphic"/>
+                                </feMerge>
+                            </filter>
+                        </defs>
+                        <circle cx="25" cy="25" r="22" stroke="url(#logoGrad)" stroke-width="1.5" fill="none" opacity="0.25"/>
+                        <path d="M25 8 A17 17 0 0 1 42 25" stroke="url(#logoGrad)" stroke-width="2" stroke-linecap="round" fill="none"/>
+                        <path d="M25 8 A17 17 0 0 0 8 25" stroke="url(#logoGrad)" stroke-width="2" stroke-linecap="round" fill="none"/>
+                        <circle cx="25" cy="25" r="7" fill="url(#logoGrad)" filter="url(#logoGlow)"/>
+                    </svg>
+                </div>
+                <span class="logo-text">
+                    <span class="text-main">EchoNote</span>
+                    <span class="text-ai">AI</span>
+                </span>
+            </div>
+            <ul class="nav-links">
+                <li class="active" data-page="dashboard">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="7" height="7" rx="1"/>
+                        <rect x="14" y="3" width="7" height="7" rx="1"/>
+                        <rect x="3" y="14" width="7" height="7" rx="1"/>
+                        <rect x="14" y="14" width="7" height="7" rx="1"/>
+                    </svg>
+                    <span>Dashboard</span>
+                </li>
+                <li data-page="help">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/>
+                        <path d="M12 17h.01"/>
+                    </svg>
+                    <span>Help</span>
+                </li>
+                <li data-page="recorder">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="9"/>
+                        <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                    </svg>
+                    <span>Recorder</span>
+                </li>
+                <li data-page="gallery">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="18" height="18" rx="2"/>
+                        <circle cx="8.5" cy="8.5" r="1.5"/>
+                        <path d="M21 15l-5-5L5 21"/>
+                    </svg>
+                    <span>Gallery</span>
+                </li>
+                <li data-page="notes">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                        <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8"/>
+                    </svg>
+                    <span>Notes</span>
+                </li>
+                <li data-page="results">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/>
+                        <path d="M12 6v6l4 2"/>
+                    </svg>
+                    <span>AI Results</span>
+                </li>
+                <li data-page="settings">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"/>
+                        <path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+                    </svg>
+                    <span>Settings</span>
+                </li>
+                <li data-page="about">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10"/>
+                        <path d="M12 16v-4M12 8h.01"/>
+                    </svg>
+                    <span>About</span>
+                </li>
+            </ul>
+        </nav>
+
+        <main class="main-content">
+            <header class="hero-header">
+                <div class="hero-bg">
+                    <div class="wave wave-1"></div>
+                    <div class="wave wave-2"></div>
+                    <div class="wave wave-3"></div>
+                    <div class="particles">
+                        <span></span><span></span><span></span><span></span><span></span>
+                    </div>
+                </div>
+                <div class="hero-content animate-fade-in">
+                    <h1 class="hero-title">
+                        <span class="title-icon">
+                            <svg viewBox="0 0 40 40" fill="none">
+                                <circle cx="20" cy="20" r="18" stroke="url(#heroGrad)" stroke-width="2"/>
+                                <path d="M20 8C20 8 14 14 14 20C14 26 20 32 20 32" stroke="url(#heroGrad)" stroke-width="2.5" stroke-linecap="round"/>
+                                <path d="M20 32C20 32 26 26 26 20C26 14 20 8 20 8" stroke="url(#heroGrad)" stroke-width="2.5" stroke-linecap="round"/>
+                            </svg>
+                        </span>
+                        EchoNote
+                    </h1>
+                    <p class="hero-subtitle">AI-Powered Voice Notes & Recording Studio</p>
+                </div>
+            </header>
+
+            <div class="page-content">
+                <section class="page active" id="dashboard">
+                        <div class="dashboard-hero animate-fade-in">
+                            <div class="dashboard-hero-bg">
+                                <div class="dh-glow dh-glow-1"></div>
+                                <div class="dh-glow dh-glow-2"></div>
+                            </div>
+                            <div class="dashboard-hero-content">
+                                <div class="dh-welcome">
+                                    <span class="dh-badge">AI-Powered</span>
+                                </div>
+                                <h1 class="dh-title">EchoNote AI</h1>
+                                <p class="dh-subtitle">Voice Notes & Recording Studio</p>
+                                <p class="dh-tagline">Record, transcribe, summarize, and share your ideas with AI.</p>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-section">
+                            <h2 class="section-title">Statistics</h2>
+                            <div class="dashboard-grid">
+                                <div class="stat-card animate-fade-in-left delay-1">
+                                    <div class="stat-icon stat-recordings">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="9"/>
+                                            <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                                        </svg>
+                                    </div>
+                                    <div class="stat-info">
+                                        <h3>Total Recordings</h3>
+                                        <p id="totalRecordings">0</p>
+                                        <span class="stat-meta">Audio & Video clips</span>
+                                    </div>
+                                </div>
+                                <div class="stat-card animate-fade-in delay-2">
+                                    <div class="stat-icon stat-notes">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M12 2a10 10 0 100 20"/>
+                                            <path d="M12 6v6l4 2"/>
+                                        </svg>
+                                    </div>
+                                    <div class="stat-info">
+                                        <h3>Notes Created</h3>
+                                        <p id="totalNotes">0</p>
+                                        <span class="stat-meta">Written & AI-generated</span>
+                                    </div>
+                                </div>
+                                <div class="stat-card animate-fade-in-right delay-3">
+                                    <div class="stat-icon stat-summaries">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                                            <path d="M14 2v6h6"/>
+                                        </svg>
+                                    </div>
+                                    <div class="stat-info">
+                                        <h3>Summaries</h3>
+                                        <p id="totalSummaries">0</p>
+                                        <span class="stat-meta">AI-powered summaries</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-section">
+                            <h2 class="section-title">Quick Actions</h2>
+                            <div class="actions-grid">
+                                <button class="action-btn premium-action animate-slide-up delay-4" data-action="record">
+                                    <div class="action-icon">
+                                        <svg viewBox="0 0 24 24" fill="currentColor">
+                                            <circle cx="12" cy="12" r="8"/>
+                                        </svg>
+                                    </div>
+                                    <div class="action-text">
+                                        <h3>Start Recording</h3>
+                                        <p>Capture audio or video with live captions</p>
+                                    </div>
+                                    <span class="action-arrow">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <button class="action-btn premium-action animate-slide-up delay-5" data-action="newnote">
+                                    <div class="action-icon action-icon-note">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M12 5v14M5 12h14"/>
+                                        </svg>
+                                    </div>
+                                    <div class="action-text">
+                                        <h3>New Note</h3>
+                                        <p>Create text notes with AI assistance</p>
+                                    </div>
+                                    <span class="action-arrow">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                                <button class="action-btn premium-action animate-slide-up delay-6" data-action="gallery">
+                                    <div class="action-icon action-icon-gallery">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                            <circle cx="8.5" cy="8.5" r="1.5"/>
+                                        </svg>
+                                    </div>
+                                    <div class="action-text">
+                                        <h3>View Gallery</h3>
+                                        <p>Browse and manage your recordings</p>
+                                    </div>
+                                    <span class="action-arrow">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                                        </svg>
+                                    </span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-row">
+                            <div class="dashboard-section dashboard-aside">
+                                <h2 class="section-title">Recent Activity</h2>
+                                <div class="activity-list" id="activityList">
+                                    <div class="activity-empty">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                            <circle cx="12" cy="12" r="9"/>
+                                            <path d="M12 6v6l4 2"/>
+                                        </svg>
+                                        <p>No recent activity yet</p>
+                                        <span>Start recording to see activity here</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="dashboard-section dashboard-aside">
+                                <h2 class="section-title">Today's AI Tools</h2>
+                                <div class="ai-tools-grid">
+                                    <div class="ai-tool-card">
+                                        <div class="ai-tool-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M12 2a10 10 0 100 20"/>
+                                                <path d="M12 6v6l4 2"/>
+                                            </svg>
+                                        </div>
+                                        <span>Transcribe</span>
+                                    </div>
+                                    <div class="ai-tool-card">
+                                        <div class="ai-tool-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                                                <path d="M14 2v6h6"/>
+                                            </svg>
+                                        </div>
+                                        <span>Summarize</span>
+                                    </div>
+                                    <div class="ai-tool-card">
+                                        <div class="ai-tool-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/>
+                                                <path d="M19 10v2a7 7 0 01-14 0v-2"/>
+                                            </svg>
+                                        </div>
+                                        <span>Voice AI</span>
+                                    </div>
+                                    <div class="ai-tool-card">
+                                        <div class="ai-tool-icon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                                <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                                            </svg>
+                                        </div>
+                                        <span>Chat</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="dashboard-section dashboard-status">
+                            <h2 class="section-title">System Status</h2>
+                            <div class="status-grid">
+                                <div class="status-card">
+                                    <div class="status-indicator status-online"></div>
+                                    <div class="status-info">
+                                        <h3>Backend</h3>
+                                        <p>Connected</p>
+                                    </div>
+                                </div>
+                                <div class="status-card">
+                                    <div class="status-indicator status-online"></div>
+                                    <div class="status-info">
+                                        <h3>API</h3>
+                                        <p>Enabled</p>
+                                    </div>
+                                </div>
+                                <div class="status-card">
+                                    <div class="status-indicator status-online"></div>
+                                    <div class="status-info">
+                                        <h3>Captions</h3>
+                                        <p>Ready</p>
+                                    </div>
+                                </div>
+                                <div class="status-card">
+                                    <div class="status-indicator status-online"></div>
+                                    <div class="status-info">
+                                        <h3>Camera</h3>
+                                        <p>Available</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                <section class="page" id="recorder">
+                    <div class="recorder-container">
+                        <div class="recorder-main">
+                            <div class="recorder-left">
+                                <div class="camera-preview-section animate-scale-in" id="cameraPreviewSection">
+                                    <div class="camera-wrapper">
+                                        <video id="cameraPreview" autoplay playsinline muted aria-label="Camera preview"></video>
+                                        <canvas id="filterCanvas" aria-hidden="true"></canvas>
+                                        <div class="filter-effects" id="filterEffects">
+                                            <div class="glow-layer"></div>
+                                            <div class="blur-layer"></div>
+                                            <div class="sparkle-layer"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <div class="audio-preview-section" id="audioPreviewSection">
+                                    <div class="audio-mic-card">
+                                        <div class="audio-mic-icon" id="audioMicIcon">
+                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                                <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/>
+                                                <path d="M19 10v2a7 7 0 01-14 0v-2"/>
+                                                <line x1="12" y1="19" x2="12" y2="23"/>
+                                                <line x1="8" y1="23" x2="16" y2="23"/>
+                                            </svg>
+                                        </div>
+                                        <div class="audio-waveform" id="audioWaveform">
+                                            <span></span><span></span><span></span><span></span><span></span>
+                                        </div>
+                                        <div class="audio-status" id="audioStatus">Ready to record audio</div>
+                                    </div>
+                                </div>
+                                <div class="captions-display">
+                                    <div class="captions-header">
+                                        <h3>Live Captions <span class="temp-label">(Temporary)</span></h3>
+                                        <span class="language-badge" id="detectedLanguage"></span>
+                                    </div>
+                                    <p class="captions-hint">Real-time display only. Not saved.</p>
+                                    <div class="captions-text" id="captionsText" role="status" aria-live="polite">Start recording to see live captions...</div>
+                                </div>
+                            </div>
+                            <div class="recorder-sidebar">
+                                <div class="filter-controls" id="filterControls">
+                                    <div class="filter-toggle">
+                                        <span id="filterLabel">Filters</span>
+                                        <label class="toggle-switch" for="filterToggle">
+                                            <input type="checkbox" id="filterToggle" aria-labelledby="filterLabel" checked>
+                                            <span class="toggle-slider"></span>
+                                        </label>
+                                    </div>
+                                    <div class="filter-options" id="filterOptions">
+                                        <button class="filter-btn active" data-filter="beauty" aria-pressed="true">Beauty</button>
+                                        <button class="filter-btn" data-filter="cinematic" aria-pressed="false">Cinematic</button>
+                                        <button class="filter-btn" data-filter="glow" aria-pressed="false">Glow</button>
+                                        <button class="filter-btn" data-filter="blur" aria-pressed="false">Blur</button>
+                                    </div>
+                                </div>
+                                <div class="recording-controls">
+                                    <div class="record-btn-wrapper">
+                                        <button class="record-btn" id="recordBtn" aria-label="Start or stop recording">
+                                            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                                <circle cx="12" cy="12" r="10"/>
+                                            </svg>
+                                        </button>
+                                        <div class="recording-indicator" id="recordingIndicator">
+                                            <span></span><span></span><span></span>
+                                        </div>
+                                    </div>
+                                    <div class="recording-timer" id="recordingTimer">00:00</div>
+                                    <div class="recording-format">
+                                        <label for="recordingFormat">Format</label>
+                                        <select id="recordingFormat" aria-label="Recording format">
+                                            <option value="audio">Audio (WebM)</option>
+                                            <option value="video">Video (WebM)</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="page" id="gallery">
+                    <div class="gallery-container">
+                        <div class="gallery-header animate-fade-in">
+                            <h2>Your Recordings</h2>
+                            <div class="gallery-filters">
+                                <button class="filter-active" data-filter="all" aria-pressed="true">All</button>
+                                <button data-filter="audio" aria-pressed="false">Audio</button>
+                                <button data-filter="video" aria-pressed="false">Video</button>
+                            </div>
+                        </div>
+                        <div class="gallery-grid" id="galleryGrid">
+                            <div class="empty-state">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="9"/>
+                                    <path d="M12 7v5l3 3"/>
+                                </svg>
+                                <p>No recordings yet. Start recording to see your files here!</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="recording-details hidden" id="recordingDetails">
+                        <div class="detail-section">
+                            <h3>Video Player</h3>
+                            <video id="detailVideoPlayer" controls></video>
+                        </div>
+                        <div class="detail-section">
+                            <h3>Transcript / Captions</h3>
+                            <div class="transcript-box" id="detailTranscript"></div>
+                        </div>
+                        <div class="detail-section">
+                            <h3>AI Summary</h3>
+                            <div class="summary-box" id="detailSummary"></div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="page" id="notes">
+                    <div class="notes-page-layout">
+                        <div class="notes-editor-card">
+                            <div class="section-header">
+                                <h2>Notes with AI</h2>
+                            </div>
+                            <label for="noteContent" class="visually-hidden">Note content</label>
+                            <textarea id="noteContent" placeholder="Write your notes here, then use AI to summarize or convert to speech..." aria-label="Write your notes"></textarea>
+                            
+                            <div class="tts-controls">
+                                <div class="tts-row">
+                                    <button class="btn-secondary compact" id="summarizeBtn">
+                                        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="9" cy="9" r="7"/>
+                                            <path d="M9 5v4l3 1.5"/>
+                                        </svg>
+                                        Summarize
+                                    </button>
+                                    <select id="voiceSelect" class="voice-select compact" aria-label="Select voice language">
+                                        <option value="en">English (US)</option>
+                                        <option value="en-GB">English (UK)</option>
+                                        <option value="en-au">English (Australia)</option>
+                                        <option value="ar">Arabic</option>
+                                    </select>
+                                    <button class="btn-primary compact" id="convertBtn">
+                                        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M9 2a2 2 0 00-2 2v5a2 2 0 004 0V4a2 2 0 00-2-2z"/>
+                                            <path d="M14 7v1.5a4.5 4.5 0 01-9 0V7"/>
+                                            <path d="M9 14v2M6 16h6"/>
+                                        </svg>
+                                        Convert
+                                    </button>
+                                </div>
+                                <div class="summary-display" id="summaryDisplay"></div>
+                                <div class="tts-options">
+                                    <label class="checkbox-label">
+                                        <input type="checkbox" id="useOriginalCheckbox">
+                                        Use original text (unchecked = use summary)
+                                    </label>
+                                    <button class="btn-save compact hidden" id="saveTtsBtn">Save</button>
+                                </div>
+                            </div>
+                            
+                            <div class="notes-actions">
+                                <button class="btn-primary compact" id="saveNoteBtn">
+                                    <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M14 15H4a1 1 0 01-1-1V4a1 1 0 011-1h8l3 3v9a1 1 0 01-1 1z"/>
+                                        <path d="M12 15v-6H5v6M5 4v3h5"/>
+                                    </svg>
+                                    Save
+                                </button>
+                                <button class="btn-export compact" id="postNoteBtn">
+                                    <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M3 9v4a1 1 0 001 1h10a1 1 0 001-1V9"/>
+                                        <polyline points="12 3 9 0 6 3"/>
+                                        <line x1="9" y1="0" x2="9" y2="9"/>
+                                    </svg>
+                                    Post Note
+                                </button>
+                                <button class="btn-export compact" id="postAllNoteBtn">
+                                    <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M3 9v4a1 1 0 001 1h10a1 1 0 001-1V9"/>
+                                        <polyline points="12 3 9 0 6 3"/>
+                                        <line x1="9" y1="0" x2="9" y2="9"/>
+                                    </svg>
+                                    Post All
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <div class="saved-notes-panel">
+                            <div class="section-header">
+                                <h3>Saved Notes</h3>
+                            </div>
+                            <div class="saved-notes-list" id="savedNotes">
+                                <div class="empty-notes">No notes saved yet.</div>
+                            </div>
+                        </div>
+                        
+                        <div class="ai-voice-section">
+                            <div class="section-header">
+                                <h3>AI Voice Outputs</h3>
+                            </div>
+                            <div class="ai-voice-grid" id="savedTtsList">
+                                <div class="empty-notes">No saved speech yet.</div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="page" id="results">
+                    <div class="results-container">
+                        <div class="ai-card">
+                            <div class="ai-card-header">
+                                <h2>AI Transcription</h2>
+                                <span class="ai-lang-badge" id="transcriptLanguage">-</span>
+                            </div>
+                            <div class="ai-text-box" id="transcriptionResult">
+                                <p>No transcription available. Record audio to see text here.</p>
+                            </div>
+                            <div class="ai-actions">
+                                <div class="ai-action-group">
+                                    <button class="ai-btn ai-btn-secondary" id="copyTranscriptBtn">
+                                        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="7" y="7" width="9" height="9" rx="1.5"/>
+                                            <path d="M4 11V4a1 1 0 011-1h7"/>
+                                        </svg>
+                                        Copy
+                                    </button>
+                                    <button class="ai-btn ai-btn-secondary" id="downloadCaptionBtn">
+                                        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M16 11v3a1 1 0 01-1 1H3a1 1 0 01-1-1v-3M5 8l4 4 4-4M9 12V5"/>
+                                        </svg>
+                                        Download
+                                    </button>
+                                </div>
+                                <button class="ai-btn ai-btn-post" id="postOriginalTextBtn">
+                                    <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M3 9v5a1 1 0 001 1h10a1 1 0 001-1V9"/>
+                                        <polyline points="12 4 9 1 6 4"/>
+                                        <line x1="9" y1="1" x2="9" y2="11"/>
+                                    </svg>
+                                    Post
+                                </button>
+                            </div>
+                        </div>
+                        <div class="ai-card">
+                            <div class="ai-card-header">
+                                <h2>AI Summary</h2>
+                            </div>
+                            <div class="ai-text-box" id="summaryResult">
+                                <p>No summary available. Generate a summary to see it here.</p>
+                            </div>
+                            <div class="ai-actions">
+                                <div class="ai-action-group">
+                                    <button class="ai-btn ai-btn-secondary" id="copySummaryBtn">
+                                        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="7" y="7" width="9" height="9" rx="1.5"/>
+                                            <path d="M4 11V4a1 1 0 011-1h7"/>
+                                        </svg>
+                                        Copy
+                                    </button>
+                                    <button class="ai-btn ai-btn-secondary" id="generateSummaryBtn">
+                                        <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="9" cy="9" r="7"/>
+                                            <path d="M9 5v4l3 2"/>
+                                        </svg>
+                                        Generate
+                                    </button>
+                                </div>
+                                <button class="ai-btn ai-btn-post" id="postSummaryBtn">
+                                    <svg viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M3 9v5a1 1 0 001 1h10a1 1 0 001-1V9"/>
+                                        <polyline points="12 4 9 1 6 4"/>
+                                        <line x1="9" y1="1" x2="9" y2="11"/>
+                                    </svg>
+                                    Post
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="page" id="settings">
+                    <div class="settings-container">
+                        <div class="settings-summary-card">
+                            <h3>Settings Status</h3>
+                            <div class="settings-badges">
+                                <span class="settings-badge" id="badgeTheme">
+                                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <circle cx="8" cy="8" r="6"/>
+                                    </svg>
+                                    <span id="badgeThemeText">Dark</span>
+                                </span>
+                                <span class="settings-badge" id="badgeVoice">
+                                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M4 4v8M8 2v12M12 5v6"/>
+                                    </svg>
+                                    <span id="badgeVoiceText">Female</span>
+                                </span>
+                                <span class="settings-badge" id="badgeRate">
+                                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M2 8h12M5 4l-3 4 3 4M11 4l-3 4 3 4"/>
+                                    </svg>
+                                    <span id="badgeRateText">1.0x</span>
+                                </span>
+                                <span class="settings-badge" id="badgeApi">
+                                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <path d="M2 8a6 6 0 1012 0 6 6 0 00-12 0z"/>
+                                        <path d="M8 4v4l3 2"/>
+                                    </svg>
+                                    <span id="badgeApiText">Local</span>
+                                </span>
+                                <span class="settings-badge" id="badgeCaptions">
+                                    <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                                        <rect x="2" y="3" width="12" height="7" rx="1"/>
+                                        <path d="M5 13h6"/>
+                                    </svg>
+                                    <span id="badgeCaptionsText">Off</span>
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="settings-group">
+                            <h3>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <circle cx="12" cy="12" r="5"/>
+                                    <path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+                                </svg>
+                                Appearance
+                            </h3>
+                            <div class="setting-row">
+                                <div class="setting-label">
+                                    <span>Theme</span>
+                                    <small>Choose light or dark appearance</small>
+                                </div>
+                                <div class="theme-toggle" role="group">
+                                    <button class="theme-btn active" data-theme="dark" aria-pressed="true">
+                                        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                                            <path d="M14 10A6 6 0 114 2a5 5 0 0010 8z"/>
+                                        </svg>
+                                        Dark
+                                    </button>
+                                    <button class="theme-btn" data-theme="light" aria-pressed="false">
+                                        <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5">
+                                            <circle cx="8" cy="8" r="4"/>
+                                            <path d="M8 1v1M8 14v1M1 8h1M14 8h1M2.5 2.5l.7.7M12.8 12.8l.7.7M2.5 13.5l.7-.7M12.8 3.2l.7-.7"/>
+                                        </svg>
+                                        Light
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="setting-row">
+                                <div class="setting-label">
+                                    <span>Accent Color</span>
+                                    <small>Choose your accent color</small>
+                                </div>
+                                <div class="color-picker" role="group">
+                                    <button class="color-btn active" data-color="#6366f1" style="background:#6366f1" aria-pressed="true" aria-label="Purple"></button>
+                                    <button class="color-btn" data-color="#8b5cf6" style="background:#8b5cf6" aria-pressed="false" aria-label="Violet"></button>
+                                    <button class="color-btn" data-color="#ec4899" style="background:#ec4899" aria-pressed="false" aria-label="Pink"></button>
+                                    <button class="color-btn" data-color="#14b8a6" style="background:#14b8a6" aria-pressed="false" aria-label="Teal"></button>
+                                    <button class="color-btn" data-color="#f59e0b" style="background:#f59e0b" aria-pressed="false" aria-label="Amber"></button>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="settings-group">
+                            <h3>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/>
+                                    <path d="M19 10v2a7 7 0 01-14 0v-2"/>
+                                    <path d="M12 19v3M8 22h8"/>
+                                </svg>
+                                Voice Settings
+                            </h3>
+                            <div class="setting-row">
+                                <div class="setting-label">
+                                    <span>Voice Type</span>
+                                    <small>Select preferred voice</small>
+                                </div>
+                                <select id="voiceType" class="setting-select" aria-label="Voice type">
+                                    <option value="female">Female</option>
+                                    <option value="male">Male</option>
+                                    <option value="soft">Soft</option>
+                                    <option value="deep">Deep</option>
+                                </select>
+                            </div>
+                            <div class="setting-row">
+                                <div class="setting-label">
+                                    <span>Speech Rate</span>
+                                    <small>Adjust playback speed: <span id="speechRateValue">1.0x</span></small>
+                                </div>
+                                <div class="speech-rate-control">
+                                    <input type="range" id="speechRate" min="0.5" max="2" step="0.1" value="1">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="settings-group">
+                            <h3>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/>
+                                    <path d="M12 6v6l4 2"/>
+                                </svg>
+                                Preferences
+                            </h3>
+                            <div class="setting-row">
+                                <div class="setting-label">
+                                    <span>Show Transcript</span>
+                                    <small>Display transcript in media modal</small>
+                                </div>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" id="showTranscript" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                            <div class="setting-row">
+                                <div class="setting-label">
+                                    <span>Live Captions</span>
+                                    <small>Show real-time captions while recording</small>
+                                </div>
+                                <label class="toggle-switch">
+                                    <input type="checkbox" id="enableCaptions" checked>
+                                    <span class="toggle-slider"></span>
+                                </label>
+                            </div>
+                            <div class="setting-row">
+                                <div class="setting-label">
+                                    <span>API Status</span>
+                                    <small id="apiStatusText">Connecting...</small>
+                                </div>
+                                <span class="api-status-indicator" id="apiStatusIndicator">
+                                    <span class="status-dot"></span>
+                                    <span class="status-text">Checking</span>
+                                </span>
+                            </div>
+                        </div>
+
+                        <div class="settings-group">
+                            <h3>
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2"/>
+                                </svg>
+                                Data Management
+                            </h3>
+                            <div class="setting-row">
+                                <div class="setting-label">
+                                    <span>Storage Location</span>
+                                    <small>Where files are stored</small>
+                                </div>
+                                <input type="text" id="storagePath" value="./backend" readonly class="setting-input-readonly">
+                            </div>
+                            <div class="setting-row-buttons">
+                                <button class="btn-secondary" id="cleanupLegacyBtn">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2"/>
+                                    </svg>
+                                    Clean Files
+                                </button>
+                                <button class="btn-danger" id="clearStorageBtn">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M3 6h18M19 6v14a2 2 0 01-2 2H7a2 2 0 01-2-2V6M8 6V4a2 2 0 012-2h4a2 2 0 012 2v2"/>
+                                    </svg>
+                                    Clear All Data
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="settings-group settings-group-footer">
+                            <button class="btn-reset" id="resetSettingsBtn">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M3 12a9 9 0 109 9 9 9 0 00-9-9"/>
+                                    <path d="M3 3v6h6"/>
+                                </svg>
+                                Reset to Default
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+<section class="page" id="about">
+                    <div class="about-page-container">
+                        <div class="about-page-header animate-fade-in">
+                            <div class="about-logo">
+                                <svg viewBox="0 0 60 60" fill="none">
+                                    <defs>
+                                        <linearGradient id="aboutGrad" x1="0" y1="0" x2="60" y2="60">
+                                            <stop offset="0%" stop-color="#f5d0fe"/>
+                                            <stop offset="50%" stop-color="#c084fc"/>
+                                            <stop offset="100%" stop-color="#ec4899"/>
+                                        </linearGradient>
+                                        <filter id="aboutGlow">
+                                            <feGaussianBlur stdDeviation="2.5" result="coloredBlur"/>
+                                            <feMerge>
+                                                <feMergeNode in="coloredBlur"/>
+                                                <feMergeNode in="SourceGraphic"/>
+                                            </feMerge>
+                                        </filter>
+                                    </defs>
+                                    <circle cx="30" cy="30" r="26" stroke="url(#aboutGrad)" stroke-width="1.5" fill="none" opacity="0.25"/>
+                                    <path d="M30 10 A20 20 0 0 1 50 30" stroke="url(#aboutGrad)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                                    <path d="M30 10 A20 20 0 0 0 10 30" stroke="url(#aboutGrad)" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+                                    <circle cx="30" cy="30" r="8" fill="url(#aboutGrad)" filter="url(#aboutGlow)"/>
+                                </svg>
+                            </div>
+                            <h2>About EchoNote AI</h2>
+                            <p class="about-page-tagline">Smart AI-Powered Voice Notes & Recording Studio</p>
+                            <p class="about-page-intro">EchoNote AI is an AI-powered system that helps users record audio/video, convert speech into text, summarize content, generate voice from text, manage notes, and post content to an external API.</p>
+                        </div>
+
+                        <div class="about-page-section">
+                            <h3>How the System Works</h3>
+                            <div class="about-hiw-grid">
+                                <div class="about-hiw-step">
+                                    <div class="hiw-number">1</div>
+                                    <div class="hiw-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="9"/>
+                                            <circle cx="12" cy="12" r="3" fill="currentColor"/>
+                                        </svg>
+                                    </div>
+                                    <h4>Record or Write</h4>
+                                    <p>Record audio/video or write notes directly</p>
+                                </div>
+                                <div class="about-hiw-step">
+                                    <div class="hiw-number">2</div>
+                                    <div class="hiw-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/>
+                                            <path d="M19 10v2a7 7 0 01-14 0v-2"/>
+                                        </svg>
+                                    </div>
+                                    <h4>AI Converts</h4>
+                                    <p>Speech to text, text to voice</p>
+                                </div>
+                                <div class="about-hiw-step">
+                                    <div class="hiw-number">3</div>
+                                    <div class="hiw-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                                            <path d="M14 2v6h6"/>
+                                        </svg>
+                                    </div>
+                                    <h4>Save & Manage</h4>
+                                    <p>Organize notes, transcripts, summaries</p>
+                                </div>
+                                <div class="about-hiw-step">
+                                    <div class="hiw-number">4</div>
+                                    <div class="hiw-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                            <path d="M22 6l-10 7L2 6"/>
+                                        </svg>
+                                    </div>
+                                    <h4>Post to API</h4>
+                                    <p>Send data to external systems</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-page-section">
+                            <h3>Tools and Technologies</h3>
+                            <div class="tech-grid">
+                                <div class="tech-card">
+                                    <div class="tech-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M16 18l6-6-6-6M8 6l-6 6 6 6"/>
+                                        </svg>
+                                    </div>
+                                    <span>HTML/CSS/JavaScript</span>
+                                    <p>Frontend interface, layout, buttons, and browser interaction</p>
+                                </div>
+                                <div class="tech-card">
+                                    <div class="tech-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+                                        </svg>
+                                    </div>
+                                    <span>Python Flask</span>
+                                    <p>Backend server, routes, media handling, and API requests</p>
+                                </div>
+                                <div class="tech-card">
+                                    <div class="tech-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                                        </svg>
+                                    </div>
+                                    <span>JSON Storage</span>
+                                    <p>Saves notes, recordings metadata, summaries, and voice info</p>
+                                </div>
+                                <div class="tech-card">
+                                    <div class="tech-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="9"/>
+                                            <circle cx="12" cy="12" r="3"/>
+                                        </svg>
+                                    </div>
+                                    <span>MediaRecorder API</span>
+                                    <p>Records audio/video from microphone and camera</p>
+                                </div>
+                                <div class="tech-card">
+                                    <div class="tech-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/>
+                                        </svg>
+                                    </div>
+                                    <span>Speech-to-Text</span>
+                                    <p>Converts voice/audio/video speech into readable transcript</p>
+                                </div>
+                                <div class="tech-card">
+                                    <div class="tech-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/>
+                                            <path d="M19 10v2a7 7 0 01-14 0v-2"/>
+                                        </svg>
+                                    </div>
+                                    <span>Text-to-Speech</span>
+                                    <p>Converts written text into voice/audio</p>
+                                </div>
+                                <div class="tech-card">
+                                    <div class="tech-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                                        </svg>
+                                    </div>
+                                    <span>FFmpeg</span>
+                                    <p>Helps process audio/video files</p>
+                                </div>
+                                <div class="tech-card">
+                                    <div class="tech-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                            <path d="M22 6l-10 7L2 6"/>
+                                        </svg>
+                                    </div>
+                                    <span>REST API</span>
+                                    <p>Sends media URLs, text, transcript, captions, summaries to external systems</p>
+                                </div>
+                                <div class="tech-card">
+                                    <div class="tech-icon">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <circle cx="12" cy="12" r="10"/>
+                                            <path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/>
+                                        </svg>
+                                    </div>
+                                    <span>Ngrok</span>
+                                    <p>Creates a public test URL for local media during API testing</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-page-section">
+                            <h3>Main Features</h3>
+                            <div class="features-mini-grid">
+                                <div class="feature-mini-card">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/>
+                                    </svg>
+                                    <span>Audio Recording</span>
+                                </div>
+                                <div class="feature-mini-card">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="2" y="4" width="20" height="14" rx="2"/><path d="M10 9l4 3-4 3"/>
+                                    </svg>
+                                    <span>Video Recording</span>
+                                </div>
+                                <div class="feature-mini-card">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/>
+                                    </svg>
+                                    <span>Speech-to-Text</span>
+                                </div>
+                                <div class="feature-mini-card">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 1a3 3 0 00-3 3v8a3 3 0 006 0V4a3 3 0 00-3-3z"/><path d="M19 10v2a7 7 0 01-14 0v-2"/>
+                                    </svg>
+                                    <span>Text-to-Speech</span>
+                                </div>
+                                <div class="feature-mini-card">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/>
+                                    </svg>
+                                    <span>Notes Management</span>
+                                </div>
+                                <div class="feature-mini-card">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M12 2a10 10 0 100 20 10 10 0 000-20z"/><path d="M12 6v6l4 2"/>
+                                    </svg>
+                                    <span>AI Summary</span>
+                                </div>
+                                <div class="feature-mini-card">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/>
+                                    </svg>
+                                    <span>Gallery</span>
+                                </div>
+                                <div class="feature-mini-card">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                                    </svg>
+                                    <span>API Posting</span>
+                                </div>
+                                <div class="feature-mini-card">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10"/>
+                                    </svg>
+                                    <span>English & Arabic</span>
+                                </div>
+                                <div class="feature-mini-card">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>
+                                    </svg>
+                                    <span>Help Assistant</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="about-page-section">
+                            <h3>Team Members</h3>
+                            <div class="team-grid">
+<div class="team-card">
+                                <div class="team-avatar-container">
+                                    <img src="./assets/team/ilhaam.jpeg" alt="Ilhaam Omar Farah" class="team-member-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                                    <div class="team-avatar-fallback" style="display:none">IOF</div>
+                                </div>
+                                <h4>Ilhaam Omar Farah</h4>
+                                <p>Batch 14</p>
+                                <span>Project Team Member</span>
+                            </div>
+                            <div class="team-card">
+                                <div class="team-avatar-container">
+                                    <img src="./assets/team/faiza.jpeg" alt="Faiza Ibrahiiim Abdullahi" class="team-member-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                                    <div class="team-avatar-fallback" style="display:none">FIA</div>
+                                </div>
+                                <h4>Faiza Ibrahiiim Abdullahi</h4>
+                                <p>Batch 14</p>
+                                <span>Project Team Member</span>
+                            </div>
+                            <div class="team-card">
+                                <div class="team-avatar-container">
+                                    <img src="./assets/team/nasteha.jpeg" alt="Nasteha Mohamed Hassan" class="team-member-photo" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex'">
+                                    <div class="team-avatar-fallback" style="display:none">NMH</div>
+                                </div>
+                                <h4>Nasteha Mohamed Hassan</h4>
+                                <p>Batch 14</p>
+                                <span>Project Team Member</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-page-mv">
+                            <div class="mv-card">
+                                <h4>Our Mission</h4>
+                                <p>To make note-taking easier using AI by helping users capture, convert, organize, and share information.</p>
+                            </div>
+                            <div class="mv-card">
+                                <h4>Our Vision</h4>
+                                <p>To build smart, accessible, and multilingual AI tools for modern learning and productivity.</p>
+                            </div>
+                        </div>
+
+                        <div class="about-footer animate-fade-in">
+                            <p>EchoNote AI - Smart Voice Notes Powered by AI</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="page" id="help">
+                    <div class="help-container">
+                        <div class="help-header animate-fade-in">
+                            <h2>EchoNote Help Assistant</h2>
+                            <p>Need help using EchoNote AI? Ask about recording, transcription, notes, TTS, gallery, or posting.</p>
+                        </div>
+                        <div class="chat-container">
+                            <div class="chat-messages" id="chatMessages">
+                                <div class="chat-message bot">
+                                    <div class="message-content">
+                                        <p>Hi! I can help you with EchoNote AI. Ask me about recording, transcription, notes, TTS, gallery, or posting.</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="quick-buttons">
+                                <button class="quick-btn" data-question="How to record?">How to record?</button>
+                                <button class="quick-btn" data-question="How to transcribe?">How to transcribe?</button>
+                                <button class="quick-btn" data-question="How to post?">How to post?</button>
+                                <button class="quick-btn" data-question="Sideen cod u duubaa?">Sideen cod u duubaa?</button>
+                                <button class="quick-btn" data-question="كيف أسجل الصوت؟">كيف أسجل الصوت؟</button>
+                            </div>
+                            <div class="chat-input-area">
+                                <input type="text" id="chatInput" placeholder="Ask about EchoNote AI..." aria-label="Ask a question" autocomplete="off">
+                                <button id="chatSendBtn" aria-label="Send message">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                        <line x1="22" y1="2" x2="11" y2="13"/>
+                                        <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                                    </svg>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <div class="modal" id="audioPlayerModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal" aria-label="Close">&times;</button>
+            <h3 id="modalTitle">Media Player</h3>
+            <video id="videoPlayer" controls style="display: none;"></video>
+            <audio id="audioPlayer" controls style="display: none;"></audio>
+            <div class="player-info" id="playerInfo"></div>
+            <div class="modal-transcript-section" id="modalTranscriptSection" style="display: none;">
+                <div class="transcript-label">Transcript</div>
+                <div class="transcript-box" id="modalTranscriptText">No transcript available</div>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast">
+        <span class="toast-message"></span>
+    </div>
+
+    <div class="modal" id="confirmModal">
+        <div class="modal-content modal-small">
+            <button class="modal-close" id="closeConfirmModal" aria-label="Close">&times;</button>
+            <h3 id="confirmModalTitle">Confirm Action</h3>
+            <p id="confirmModalMessage">Are you sure?</p>
+            <div class="modal-actions">
+                <button class="btn-secondary" id="cancelModalBtn">Cancel</button>
+                <button class="btn-danger" id="confirmModalBtn">Confirm</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
